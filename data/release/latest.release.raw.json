@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 712,
       "digest": "sha256:35110bba7d1b394cc62338cd46040dc8040d96b8ff0eb379bf799c95d5bf3e14",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-04-13T14:18:22Z",
       "updated_at": "2026-04-13T14:18:22Z",
       "browser_download_url": "https://github.com/thekarel/rum/releases/download/v1.2.8/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1662334,
       "digest": "sha256:86f09bc1b4c9c79417308671cd0fa358c3799f1fa9191997af841e5a20344340",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-04-13T14:18:20Z",
       "updated_at": "2026-04-13T14:18:21Z",
       "browser_download_url": "https://github.com/thekarel/rum/releases/download/v1.2.8/rum_Darwin_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1776430,
       "digest": "sha256:d20b80491e82705fc944707e4a6a8ec4e7ff1129285fae8e8d1be24e51874c09",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-04-13T14:18:21Z",
       "updated_at": "2026-04-13T14:18:21Z",
       "browser_download_url": "https://github.com/thekarel/rum/releases/download/v1.2.8/rum_Darwin_x86_64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1784002,
       "digest": "sha256:6de1e88194c499aa7b7de6fed6df4538e6ba2995b4db8bf31e8616fbd36f0167",
-      "download_count": 205,
+      "download_count": 206,
       "created_at": "2026-04-13T14:18:20Z",
       "updated_at": "2026-04-13T14:18:21Z",
       "browser_download_url": "https://github.com/thekarel/rum/releases/download/v1.2.8/rum_Linux_x86_64.tar.gz"
